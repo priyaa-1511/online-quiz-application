@@ -1,0 +1,90 @@
+/* Styles for the online quiz application pages */
+body {
+    margin: 0; /* Removes default browser margin */
+    font-family: Arial, sans-serif; /* Uses a clean sans-serif font for readability */
+    background-color: #f2f6ff; /* Light background color for a modern appearance */
+    color: #333; /* Dark text color for readability */
+}
+
+.container {
+    max-width: 480px; /* Restricts width for better reading on large screens */
+    margin: 80px auto; /* Centers the container vertically and horizontally */
+    padding: 24px; /* Adds space inside the container */
+    background-color: #ffffff; /* White background for card-like layout */
+    border-radius: 12px; /* Rounded corners for a friendly look */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); /* Adds subtle shadow for depth */
+}
+
+h1 {
+    margin-top: 0; /* Removes default top margin for headings */
+    text-align: center; /* Centers the page title */
+}
+
+label {
+    display: block; /* Makes labels occupy full width above inputs */
+    margin-top: 16px; /* Adds space between form fields */
+    margin-bottom: 8px; /* Space between label and input */
+    font-weight: bold; /* Emphasizes field labels */
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%; /* Make inputs fill available width */
+    padding: 12px; /* Comfortable padding for usability */
+    border: 1px solid #ced4da; /* Light gray border */
+    border-radius: 8px; /* Rounded input corners */
+    box-sizing: border-box; /* Include padding in width calculation */
+}
+
+button,
+.button {
+    display: inline-flex; /* Use inline-flex for better alignment */
+    align-items: center; /* Align content vertically */
+    justify-content: center; /* Center button text */
+    width: auto; /* Allow the button size to adjust to content */
+    padding: 12px 20px; /* Comfortable clickable area */
+    margin-top: 20px; /* Space above buttons */
+    background-color: #2563eb; /* Blue button background */
+    color: #ffffff; /* White text on buttons */
+    border: none; /* Remove default border */
+    border-radius: 8px; /* Rounded corners for buttons */
+    text-decoration: none; /* Remove underline from anchor styled as button */
+    cursor: pointer; /* Pointer cursor on hover */
+    font-size: 1rem; /* Consistent font size */
+}
+
+.button-secondary {
+    background-color: #6b7280; /* Gray secondary action button */
+}
+
+.button-row {
+    display: flex; /* Arrange buttons horizontally */
+    gap: 16px; /* Space between buttons */
+    justify-content: center; /* Center the action buttons */
+    flex-wrap: wrap; /* Wrap buttons on smaller screens */
+    margin-top: 24px; /* Space above the row */
+}
+
+.message {
+    margin-top: 16px; /* Space above status messages */
+    color: #dc2626; /* Red color for error messages */
+}
+
+.question-card {
+    background-color: #f8fafc; /* Light card background for questions */
+    border: 1px solid #e5e7eb; /* Light border around questions */
+    border-radius: 10px; /* Rounded corners for quiz cards */
+    padding: 16px; /* Space inside each question card */
+    margin-bottom: 18px; /* Space between questions */
+}
+
+.question-card h2 {
+    margin-top: 0; /* Remove default top margin for question headings */
+    margin-bottom: 12px; /* Space below the question heading */
+}
+
+.question-option {
+    display: block; /* Each option takes full width */
+    margin-bottom: 10px; /* Space between options */
+    cursor: pointer; /* Pointer style for selectable options */
+}

@@ -1,0 +1,6 @@
+com\example\onlinequiz\OnlineQuizApplication.class
+com\example\onlinequiz\repository\UserRepository.class
+com\example\onlinequiz\model\User.class
+com\example\onlinequiz\model\QuizQuestion.class
+com\example\onlinequiz\controller\QuizController.class
+com\example\onlinequiz\controller\AuthController.class
